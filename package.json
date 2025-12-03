@@ -1,0 +1,17 @@
+{
+  "name": "better-call-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-call": "^1.1.4",
+    "zod": "^4.1.13"
+  }
+}
